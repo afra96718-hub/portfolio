@@ -1,0 +1,928 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AFFU | Luxury Silver Jewellery</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --burgundy: #3b1025;
+    --gold: #d4af75;
+    --ivory: #fff9f0;
+    --rose: #ead5d8;
+    --dark: #292329;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "DM Sans", sans-serif;
+    background: var(--ivory);
+    color: var(--dark);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* Announcement */
+
+.announcement {
+    background: var(--burgundy);
+    color: var(--gold);
+    text-align: center;
+    padding: 10px;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+/* Navbar */
+
+header {
+    background: var(--ivory);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #eadfe2;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 38px;
+    letter-spacing: 5px;
+    font-weight: 700;
+    color: var(--burgundy);
+}
+
+.logo span {
+    color: var(--gold);
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+    font-size: 12px;
+}
+
+.nav-links a:hover {
+    color: #b08b54;
+}
+
+.nav-icons button {
+    border: none;
+    background: transparent;
+    color: var(--burgundy);
+    font-size: 22px;
+    margin-left: 12px;
+}
+
+/* Hero */
+
+.hero {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(--rose);
+    align-items: center;
+}
+
+.hero-text {
+    padding: 60px;
+}
+
+.small-title {
+    color: #987044;
+    letter-spacing: 3px;
+    font-size: 11px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 65px;
+    line-height: 1;
+    color: var(--burgundy);
+    margin-bottom: 25px;
+}
+
+.hero p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #66545d;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--burgundy);
+    color: white;
+    padding: 15px 25px;
+    border: 1px solid var(--burgundy);
+    font-size: 11px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: transparent;
+    color: var(--burgundy);
+}
+
+.hero-image {
+    height: 500px;
+    background: url("https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1000&q=85") center/cover;
+}
+
+/* Sections */
+
+section {
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 48px;
+    color: var(--burgundy);
+}
+
+.section-title p {
+    color: #786c72;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+/* Categories */
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.category {
+    position: relative;
+    height: 250px;
+    overflow: hidden;
+}
+
+.category img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.category:hover img {
+    transform: scale(1.08);
+}
+
+.category button {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    right: 15px;
+    padding: 13px;
+    border: none;
+    background: var(--ivory);
+    color: var(--burgundy);
+    font-family: "Cormorant Garamond", serif;
+    font-size: 22px;
+}
+
+/* Products */
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.product {
+    background: white;
+    position: relative;
+}
+
+.product img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 15px;
+}
+
+.product h3 {
+    font-family: "Cormorant Garamond", serif;
+    color: var(--burgundy);
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.product p {
+    font-size: 11px;
+    color: #786c72;
+    margin-bottom: 10px;
+}
+
+.price {
+    font-weight: 600;
+    color: var(--burgundy);
+}
+
+.add-cart {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: transparent;
+    border: 1px solid var(--burgundy);
+    color: var(--burgundy);
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.add-cart:hover {
+    background: var(--burgundy);
+    color: white;
+}
+
+.wishlist {
+    position: absolute;
+    right: 12px;
+    top: 12px;
+    border: none;
+    background: white;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    color: var(--burgundy);
+    font-size: 20px;
+}
+
+/* Brand Story */
+
+.story {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: var(--rose);
+}
+
+.story img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.story-text {
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.story-text h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 48px;
+    color: var(--burgundy);
+    margin-bottom: 20px;
+}
+
+.story-text p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: #66545d;
+    margin-bottom: 25px;
+}
+
+/* Promotion */
+
+.promo {
+    background: var(--burgundy);
+    color: var(--gold);
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.promo h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.promo p {
+    color: var(--ivory);
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.promo .btn {
+    background: var(--gold);
+    color: var(--burgundy);
+    border-color: var(--gold);
+}
+
+/* Newsletter */
+
+.newsletter {
+    text-align: center;
+    background: var(--rose);
+    padding: 50px 20px;
+}
+
+.newsletter h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 42px;
+    color: var(--burgundy);
+    margin-bottom: 15px;
+}
+
+.newsletter input {
+    padding: 14px;
+    width: 250px;
+    border: 1px solid #d8c7cc;
+    margin-top: 20px;
+}
+
+.newsletter button {
+    padding: 14px 20px;
+    border: none;
+    background: var(--burgundy);
+    color: white;
+}
+
+/* Footer */
+
+footer {
+    background: var(--burgundy);
+    color: var(--ivory);
+    padding: 50px 25px;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+footer h3 {
+    font-family: "Cormorant Garamond", serif;
+    color: var(--gold);
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+footer p,
+footer a {
+    color: #e5d7de;
+    font-size: 12px;
+    line-height: 2;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 35px;
+    border-top: 1px solid #654052;
+    padding-top: 20px;
+    font-size: 11px;
+}
+
+/* Cart */
+
+.cart-box {
+    position: fixed;
+    right: -400px;
+    top: 0;
+    width: 350px;
+    max-width: 100%;
+    height: 100%;
+    background: var(--ivory);
+    z-index: 200;
+    padding: 25px;
+    transition: 0.3s;
+    overflow-y: auto;
+    box-shadow: 0 0 30px #0002;
+}
+
+.cart-box.open {
+    right: 0;
+}
+
+.cart-box h2 {
+    font-family: "Cormorant Garamond", serif;
+    color: var(--burgundy);
+    margin-bottom: 25px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #eadfe2;
+    padding-bottom: 12px;
+    font-size: 13px;
+}
+
+.cart-item button {
+    border: none;
+    background: transparent;
+    color: #a04a65;
+}
+
+.cart-total {
+    margin-top: 25px;
+    font-weight: bold;
+    color: var(--burgundy);
+}
+
+.close-cart {
+    float: right;
+    border: none;
+    background: transparent;
+    font-size: 25px;
+    color: var(--burgundy);
+}
+
+/* Responsive */
+
+@media(max-width: 900px) {
+    .nav-links {
+        gap: 12px;
+    }
+
+    .hero-text {
+        padding: 35px;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .categories,
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 600px) {
+    .navbar {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero-content,
+    .story {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-text {
+        padding: 35px 25px;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero-image {
+        height: 300px;
+    }
+
+    .categories {
+        gap: 10px;
+    }
+
+    .category {
+        height: 180px;
+    }
+
+    .product img {
+        height: 200px;
+    }
+
+    .story img {
+        height: 280px;
+    }
+
+    .story-text {
+        padding: 30px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="announcement">
+    A LITTLE LUXURY, DELIVERED TO YOU | FREE SHIPPING ABOVE ₹999
+</div>
+
+<header>
+<nav class="navbar">
+    <a href="#" class="logo">AFFU<span>✦</span></a>
+
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#categories">Collections</a>
+        <a href="#shop">Shop All</a>
+        <a href="#story">Our Story</a>
+        <a href="#gifts">Gifting</a>
+    </div>
+
+    <div class="nav-icons">
+        <button onclick="openCart()">♧ <span id="cartCount">0</span></button>
+    </div>
+</nav>
+</header>
+
+<!-- Hero -->
+
+<div class="hero" id="home">
+    <div class="hero-content">
+        <div class="hero-text">
+            <div class="small-title">The AFFU Silver Edit</div>
+            <h1>Elegance,<br>crafted in silver.</h1>
+            <p>
+                Discover timeless sterling silver jewellery
+                designed to celebrate your beauty, your moments,
+                and your individuality.
+            </p>
+            <a href="#shop" class="btn">Explore Collection ↗</a>
+        </div>
+
+        <div class="hero-image"></div>
+    </div>
+</div>
+
+<!-- Categories -->
+
+<section id="categories">
+    <div class="section-title">
+        <h2>Shop by Category</h2>
+        <p>Find your signature sparkle.</p>
+    </div>
+
+    <div class="categories">
+        <div class="category">
+            <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=700&q=80" alt="Silver rings">
+            <button onclick="filterProducts('Rings')">Silver Rings</button>
+        </div>
+
+        <div class="category">
+            <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=700&q=80" alt="Silver earrings">
+            <button onclick="filterProducts('Earrings')">Silver Earrings</button>
+        </div>
+
+        <div class="category">
+            <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=700&q=80" alt="Silver necklaces">
+            <button onclick="filterProducts('Necklaces')">Necklaces</button>
+        </div>
+
+        <div class="category">
+            <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=700&q=80" alt="Silver bracelets">
+            <button onclick="filterProducts('Bracelets')">Bracelets</button>
+        </div>
+    </div>
+</section>
+
+<!-- Products -->
+
+<section id="shop">
+    <div class="section-title">
+        <h2>Most Loved by AFFU</h2>
+        <p>Beautiful pieces for every beautiful moment.</p>
+    </div>
+
+    <div class="products" id="products"></div>
+</section>
+
+<!-- Story -->
+
+<section id="story">
+    <div class="story">
+        <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1000&q=85" alt="AFFU jewellery">
+        <div class="story-text">
+            <div class="small-title">The Heart of AFFU</div>
+            <h2>More than jewellery.<br>A feeling.</h2>
+            <p>
+                At AFFU, we believe the simplest pieces can hold
+                the most beautiful stories. Our sterling silver
+                designs bring timeless elegance to your everyday
+                and make meaningful moments shine.
+            </p>
+            <a href="#shop" class="btn">Discover AFFU</a>
+        </div>
+    </div>
+</section>
+
+<!-- Promotion -->
+
+<section id="gifts">
+    <div class="promo">
+        <h2>Your Everyday, A Little More Extraordinary.</h2>
+        <p>Find a beautiful little treasure for someone you love.</p>
+        <a href="#shop" class="btn">Shop Gifts ↗</a>
+    </div>
+</section>
+
+<!-- Newsletter -->
+
+<div class="newsletter">
+    <h2>Stay in Love with Silver.</h2>
+    <p>Join the AFFU circle for new collections and exclusive offers.</p>
+
+    <form onsubmit="subscribe(event)">
+        <input type="email" placeholder="Your email address" required>
+        <button type="submit">Subscribe</button>
+    </form>
+</div>
+
+<!-- Footer -->
+
+<footer>
+    <div class="footer-content">
+        <div>
+            <a href="#" class="logo" style="color:white">AFFU<span>✦</span></a>
+            <p>A touch of elegance,<br>a lifetime of sparkle.</p>
+        </div>
+
+        <div>
+            <h3>Shop</h3>
+            <p><a href="#shop">Rings</a></p>
+            <p><a href="#shop">Earrings</a></p>
+            <p><a href="#shop">Necklaces</a></p>
+            <p><a href="#shop">Bracelets</a></p>
+        </div>
+
+        <div>
+            <h3>Customer Care</h3>
+            <p><a href="#">Contact Us</a></p>
+            <p><a href="#">Shipping & Returns</a></p>
+            <p><a href="#">Jewellery Care</a></p>
+            <p><a href="#">FAQs</a></p>
+        </div>
+
+        <div>
+            <h3>Follow AFFU</h3>
+            <p><a href="#">Instagram</a></p>
+            <p><a href="#">Pinterest</a></p>
+            <p><a href="#story">Our Story</a></p>
+        </div>
+    </div>
+
+    <div class="copyright">
+        © 2026 AFFU Jewellery. All Rights Reserved.
+    </div>
+</footer>
+
+<!-- Shopping Cart -->
+
+<div class="cart-box" id="cartBox">
+    <button class="close-cart" onclick="closeCart()">×</button>
+    <h2>Your Shopping Bag</h2>
+
+    <div id="cartItems"></div>
+
+    <div class="cart-total">
+        Total: ₹<span id="total">0</span>
+    </div>
+
+    <br>
+    <button class="btn" onclick="checkout()">Checkout</button>
+</div>
+
+<script>
+const products = [
+    {
+        name: "Celestial Silver Ring",
+        category: "Rings",
+        price: 1499,
+        image: "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+        name: "Moonlight Pendant",
+        category: "Necklaces",
+        price: 2299,
+        image: "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+        name: "Pearl Drop Earrings",
+        category: "Earrings",
+        price: 1899,
+        image: "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+        name: "Infinity Silver Bracelet",
+        category: "Bracelets",
+        price: 2499,
+        image: "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+        name: "Heart Silver Pendant",
+        category: "Necklaces",
+        price: 1699,
+        image: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+        name: "Floral Silver Studs",
+        category: "Earrings",
+        price: 1299,
+        image: "https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+        name: "Minimal Silver Band",
+        category: "Rings",
+        price: 1199,
+        image: "https://images.unsplash.com/photo-1603569283847-aa295f0d016a?auto=format&fit=crop&w=700&q=80"
+    },
+    {
+        name: "Classic Silver Chain",
+        category: "Bracelets",
+        price: 2099,
+        image: "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=700&q=80"
+    }
+];
+
+let cart = JSON.parse(localStorage.getItem("affuCart")) || [];
+
+function displayProducts(list = products) {
+    const container = document.getElementById("products");
+
+    container.innerHTML = list.map((product, index) => `
+        <div class="product">
+            <img src="${product.image}" alt="${product.name}">
+
+            <button class="wishlist" onclick="wishlist('${product.name}')">♡</button>
+
+            <div class="product-info">
+                <h3>${product.name}</h3>
+                <p>925 Sterling Silver</p>
+                <div class="price">₹${product.price.toLocaleString("en-IN")}</div>
+
+                <button class="add-cart" onclick="addToCart(${products.indexOf(product)})">
+                    Add to Bag
+                </button>
+            </div>
+        </div>
+    `).join("");
+}
+
+function addToCart(index) {
+    const product = products[index];
+    const existing = cart.find(item => item.name === product.name);
+
+    if (existing) {
+        existing.quantity++;
+    } else {
+        cart.push({...product, quantity: 1});
+    }
+
+    saveCart();
+    updateCart();
+    alert(product.name + " added to your bag!");
+}
+
+function saveCart() {
+    localStorage.setItem("affuCart", JSON.stringify(cart));
+}
+
+function updateCart() {
+    document.getElementById("cartCount").textContent =
+        cart.reduce((sum, item) => sum + item.quantity, 0);
+
+    const container = document.getElementById("cartItems");
+
+    container.innerHTML = cart.map((item, index) => `
+        <div class="cart-item">
+            <div>
+                <strong>${item.name}</strong><br>
+                ₹${item.price} × ${item.quantity}
+                <br>
+                <button onclick="changeQuantity(${index}, -1)">−</button>
+                <button onclick="changeQuantity(${index}, 1)">+</button>
+            </div>
+
+            <button onclick="removeItem(${index})">Remove</button>
+        </div>
+    `).join("");
+
+    const total = cart.reduce(
+        (sum, item) => sum + item.price * item.quantity, 0
+    );
+
+    document.getElementById("total").textContent =
+        total.toLocaleString("en-IN");
+}
+
+function changeQuantity(index, amount) {
+    cart[index].quantity += amount;
+
+    if (cart[index].quantity <= 0) {
+        cart.splice(index, 1);
+    }
+
+    saveCart();
+    updateCart();
+}
+
+function removeItem(index) {
+    cart.splice(index, 1);
+    saveCart();
+    updateCart();
+}
+
+function openCart() {
+    document.getElementById("cartBox").classList.add("open");
+}
+
+function closeCart() {
+    document.getElementById("cartBox").classList.remove("open");
+}
+
+function filterProducts(category) {
+    const filtered = products.filter(
+        product => product.category === category
+    );
+
+    displayProducts(filtered);
+    document.getElementById("shop").scrollIntoView();
+}
+
+function wishlist(name) {
+    alert(name + " added to your wishlist!");
+}
+
+function subscribe(event) {
+    event.preventDefault();
+    alert("Thank you for joining the AFFU circle!");
+    event.target.reset();
+}
+
+function checkout() {
+    if (cart.length === 0) {
+        alert("Your shopping bag is empty!");
+    } else {
+        alert("This is a demo checkout. Connect a payment gateway to accept real orders.");
+    }
+}
+
+displayProducts();
+updateCart();
+</script>
+
+</body>
+</html>
